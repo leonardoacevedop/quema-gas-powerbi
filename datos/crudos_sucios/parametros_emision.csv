@@ -1,0 +1,9 @@
+parametro,valor,unidad,fuente_o_nota,estado_verificacion
+mmpc_a_m3,28316.85,m3 por MMscf,Conversion de volumen (1 ft3 = 0.0283168 m3),verificado: constante fisica; revisar condiciones estandar de cada operador
+poder_calorifico,1037.0,Btu/scf,Valor tipico citado por EPA para gas natural,por verificar contra EPA GHG Emission Factors Hub
+factor_co2_gas_natural,53.06,kg CO2/MMBtu,Factor de combustion de gas natural (EPA),por verificar contra EPA GHG Emission Factors Hub
+eficiencia_combustion,0.98,fraccion,Supuesto didactico de quemador bien operado,supuesto
+fraccion_ch4,0.85,fraccion volumetrica,Supuesto sintetico,supuesto
+densidad_ch4,0.68,kg/m3,Aprox. a 15 C y 1 atm,por verificar
+gwp100_ch4,28.0,adimensional,IPCC AR5 (AR6 fosil: 29.8),por verificar contra IPCC
+meta_aprovechamiento,0.98,fraccion,Meta citada en prensa y regulacion mexicana de aprovechamiento de gas asociado,por verificar texto vigente (CNH->CNE)

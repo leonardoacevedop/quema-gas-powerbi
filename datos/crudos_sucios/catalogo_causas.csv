@@ -1,0 +1,8 @@
+codigo,categoria,evitable,tipo_quema_didactico
+COMP,Paro de compresor,Si,No rutinaria
+INFRA,Falta de infraestructura / ducto saturado,Si,Rutinaria
+MTTO,Mantenimiento programado,No,No rutinaria
+H2S,Alto H2S / endulzadora fuera,Si,No rutinaria
+ELEC,Falla electrica / servicios,Si,No rutinaria
+EMER,Emergencia / seguridad,No,No rutinaria
+ARR,Arranque / paro de planta,No,No rutinaria

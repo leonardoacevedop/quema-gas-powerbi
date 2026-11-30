@@ -1,0 +1,423 @@
+folio;id_quemador;inicio;fin;duracion;causa_reportada;clasificacion_operador;volumen_extra_mmpc;responsable
+EV-00001;FL-010;2024-01-01 13:35;2024-01-02 01:00;11.4;alto contenido de H2S;;10.617;Mantenimiento
+EV-00002;FL-015;2024-01-06 09:08;2024-01-07 16:57;31.8;DISPARO DE COMPRESOR POR VIBRACION;Paro de compresor;12.428;Ingenieria
+EV-00003;FL-011;2024-01-09 01:59;2024-01-11 00:16;46.3;compresor fuera de servicio;;29.791;Operacion
+EV-00004;FL-016;14/01/2024 20:04;15/01/2024 02:24;6.3;INTERRUPCION DE SUMINISTRO DE VAPOR;Falla electrica / servicios;1.794;Ingenieria
+EV-00005;FL-008;2024-01-17 12:46;2024-01-17 23:54;11.1;Paro compresor CG-2;;4.878;Ingenieria
+EV-00006;FL-005;18/01/2024 20:42;18/01/2024 23:28;2.8;ducto satuurado ;;0,551;Mantenimiento
+EV-00007;FL-003;2024-01-23 10:29;2024-01-25 04:59;42.5;falla compresor de gas;;20.992;Seguridad
+EV-00008;FL-009;24/01/2024 04:27 AM;25/01/2024 11:40 PM;43.2;MANTENIMIENTO PREVENTIVO;Mantenimiento programado;10.256;Ingenieria
+EV-00009;FL-015;2024-01-26 09:41;2024-01-26 21:43;12.0;alivio de presion por seguridad;Emergencia / seguridad;3.020;Ingenieria
+EV-00010;FL-005;2024-01-26 18:45;2024-01-28 04:32;33.8;perdida de energia electrica;Falla electrica;11,070;Seguridad
+EV-00011;FL-002;27/01/2024 08:03;en curso;5.9;restriccion en gasoducto;Falta de infraestructura;5.793;Ingenieria
+EV-00012;FL-010;06/02/2024 12:49;06/02/2024 17:19;4.5;Paro compresor CG-2;Paro de compresor;4.734;Mantenimiento
+EV-00013;FL-003;2024-02-06 16:03;2024-02-10 18:46;98.7;falla electrica;Falla electrica / servicios;66.790;Mantenimiento
+EV-00014;FL-011;2024-02-08 15:25;2024-02-07 09:42;29.7;paro programado por mantenimiento;Mantenimiento programado;7.966;Ingenieria
+EV-00015;FL-010;09/02/2024 06:24;09/02/2024 14:49;8.4;sin infraestructura para manejo de gas;Falta de infraestructura;5.707;Mantenimiento
+EV-00016;FL-003;2024-02-13 06:04;2024-02-13 19:48;13.7;falla electrica;;5,294;Mantenimiento
+EV-00017;FL-017;2024-02-15 11:18;2024-02-16 04:30;17.2;mantenimient oprogramado ;Mantenimiento programado;6.486;Seguridad
+EV-00018;FL-017;19/02/2024 18:08;20/02/2024 11:22;17.2;arranque de planta;;6.870;Ingenieria
+EV-00019;FL-009;24/02/2024 11:07;25/02/2024 13:45;26.6;pueesta en marcha;Arranque / paro de planta;6.439;Mantenimiento
+EV-00020;FL-014;2024-02-24 15:01;2024-02-24 19:41;4.7;restriccion en gasoducto ;Falta de infraestructura / ducto saturado;2.126;Ingenieria
+EV-00021;FL-008;2024-03-01 02:46;2024-03-01 22:33;0,8 dias;desfogue por emergencia;Emergencia / seguridad;4.569;Operacion
+EV-00022;FL-002;2024-03-11 18:13;en curso;34.6;mantenimiento preventivo;Mantenimiento programado;27.923;Seguridad
+EV-00023;FL-007;2024-03-12 00:48;2024-03-13 03:17;1,1 dias;mtt oprog. de planta;;11.221;Operacion
+EV-00024;FL-007;13/03/2024 09:36;13/03/2024 13:12;3.6;interrupcion de suministro de vapor;;1.105;Operacion
+EV-00025;FL-006;2024-03-15 19:20;2024-03-15 23:32;4.2;falla electrica;Falla electrica / servicios;1.750;Operacion
+EV-00026;FL-011;2024-03-19 10:56;2024-03-20 02:07;0,6 dias;paro por emergecnia;ARRANQUE / PARO DE PLANTA;9.927;Ingenieria
+EV-00027;FL-012;2024-03-21 01:19;2024-03-22 17:05;39.8;disparo de compresor por vibracion;;19.668;Operacion
+EV-00028;FL-005;2024-03-21 21:02;2024-03-23 01:26;28.4;mtto prog. de planta;MANTENIMIENTO PROGRAMADO;7.440;Seguridad
+EV-00029;FL-004;2024-03-30 11:07;2024-03-31 00:56;13.8;compresor fuera de servicio;;10.865;Operacion
+EV-00030;FL-009;2024-04-09 10:58;2024-04-11 04:30;42 hrs;disparo de compresor por vibracion;Falta de infraestructura / ducto saturado;7.029;Operacion
+EV-00031;FL-014;11/04/2024 10:20 AM;12/04/2024 03:59 PM;29.7;RESTRICCION EN GASODUCTO;;17.511;Ingenieria
+EV-00032;FL-013;12/04/2024 21:26;13/04/2024 05:45;8.3;falla en servicios auxiliares;Falla electrica;3.583;Ingenieria
+EV-00033;FL-001;2024-04-12 23:53;2024-04-13 16:55;17.0;mtto prog. de planta;;12.339;Operacion
+EV-00034;FL-004;16/04/2024 04:13 PM;18/04/2024 02:31 PM;46.3;paro de compresor;Paro de compresor;49.920;Ingenieria
+EV-00035;FL-016;19/04/2024 03:03;19/04/2024 05:31;2.5;mtto prog. de planta;Mantenimiento programado;0.948;Seguridad
+EV-00036;FL-014;2024-04-21 09:36;2024-04-22 08:21;22.7;sin infraestructura para manejo de gas ;;3,781;Mantenimiento
+EV-00037;FL-014;2024-04-23 04:24;2024-04-24 02:44;22.3;EVETO DE SEGURIDAD EN INSTALACION;;10.093;Mantenimiento
+EV-00038;FL-015;01/05/2024 02:39;02/05/2024 17:26;38.8;paro programado por mantenimiento;;12.006;Seguridad
+EV-00039;FL-010;01/05/2024 04:14;01/05/2024 18:00;13.8;ducto saturado;Falta de infraestructura / ducto saturado;10.934;Seguridad
+EV-00040;FL-010;2024-05-03 23:20;2024-05-04 12:29;13.2;paro programado por mantenimieento;;9.308;Mantenimiento
+EV-00041;FL-003;2024-05-05 06:25;2024-05-06 10:24;28.0;falla en servicios auxiliares;;12.830;Ingenieria
+EV-00042;FL-016;06/05/2024 12:28;06/05/2024 19:23;6.9;perdida de energia electrica;;1.632;Seguridad
+EV-00043;FL-008;2024-05-08 19:37;2024-05-09 10:29;14.9;mantenimiento programado ;Mantenimiento programado;7.356;Ingenieria
+EV-00044;FL-012;2024-05-10 19:38;2024-05-11 19:41;24 hrs;paro por emergencia;Emergencia;10.112;Ingenieria
+EV-00045;FL-006;13/05/2024 03:03;14/05/2024 18:42;39.7;mantenimiento preventivo;Mantenimiento programado;10.058;Mantenimiento
+EV-00046;FL-012;2024-05-18 03:30;2024-05-19 00:24;20.9;mtto prog. de planta;;8.926;Operacion
+EV-00047;FL-009;19/05/2024 09:27;23/05/2024 18:22;104.9;compresor fuera de servicio;;30.311;Ingenieria
+EV-00048;FL-001;23/05/2024 00:57;23/05/2024 10:27;10 hrs;mantenimiento preventivo;Mantenimiento programado;17.602;Mantenimiento
+EV-00049;FL-004;2024-05-24 15:59;2024-05-25 16:43;24.7;FALLA COMPRESOR DE GAS;;31.846;Mantenimiento
+EV-00050;FL-014;24/05/2024 19:18;27/05/2024 01:35;54.3;paro de compresor;Paro de compresor;24.367;Ingenieria
+EV-00051;FL-013;2024-05-25 23:09;2024-05-26 18:25;19.3;falta de capacidad de transporte;Falta de infraestructura / ducto saturado;10.365;Ingenieria
+EV-00052;FL-001;28/05/2024 11:48;28/05/2024 14:11;2.4;compresor fuera de servicio;Paro de compresor;2.390;Ingenieria
+EV-00053;FL-003;29/05/2024 13:47;30/05/2024 11:12;21.4;fallaa electrica;Falla electrica;15,465;Seguridad
+EV-00054;FL-013;2024-05-30 02:49;2024-05-30 06:15;3.4;SIN INFRAESTRUCTURA PARA MANEJO DE GAS;Falta de infraestructura / ducto saturado;1.198;Ingenieria
+EV-00055;FL-002;01/06/2024 17:15;02/06/2024 18:50;26 hrs;mtto prog. de planta;;24.327;Mantenimiento
+EV-00056;FL-004;02/06/2024 15:00;02/06/2024 21:07;6.1;interrupcion de suministro de vapor;;5.284;Seguridad
+EV-00057;FL-008;05/06/2024 23:58;22/06/2024 15:58;400.0;disparo de compresor por vibracion;;53.074;Operacion
+EV-00058;FL-003;2024-06-06 06:56;2024-06-06 19:52;12.9;Paro compresor CG-2;;6.911;Seguridad
+EV-00059;FL-012;08/06/2024 08:14;07/06/2024 14:31;17.7;compresor fuera de servicio;Paro de compresor;10.055;Operacion
+EV-00060;FL-001;2024-06-12 05:53;2024-06-13 02:46;20.9;paroo por emergencia;Emergencia / seguridad;23.135;Operacion
+EV-00061;FL-013;2024-06-12 12:33;2024-06-14 03:26;39 hrs;compresor fuera de servicio;Paro de compresor;8.960;Seguridad
+EV-00062;FL-015;2024-06-13 16:20;2024-06-15 09:16;40.9;ducto saturado ;;5.460;Operacion
+EV-00063;FL-004;2024-06-15 11:38;2024-06-15 20:20;8.7;matnenimiento programado;;11.147;Ingenieria
+EV-00064;FL-007;2024-06-17 10:52;2024-06-18 12:56;26.1;perdida de energia electrica;;18,523;Operacion
+EV-00065;FL-003;24/06/2024 18:59;25/06/2024 21:47;26.8;MANTENIMIENTO PROGRAMADO ;Mantenimiento programado;18.950;Ingenieria
+EV-00066;FL-010;03/07/2024 19:57;05/07/2024 02:45;30.8;mantenimiento preventivo;Mantenimiento programado;13.147;Seguridad
+EV-00067;FL-008;2024-07-06 03:35;2024-07-06 18:25;14.8;sin infraestructura para manejo de gas;FALTA DE INFRAESTRUCTURA / DUCTO SATURADO;4.530;Ingenieria
+EV-00068;FL-017;15/07/2024 09:04;16/07/2024 19:12;34.1;paro programado por mantenimiento;Mantenimiento programado;5.615;Operacion
+EV-00069;FL-009;2024-07-18 20:29;2024-07-19 12:47;16.3;EVENTO DE SEGURIDAD EN INSTALACION;EMERGENCIA / SEGURIDAD;4.486;Operacion
+EV-00070;FL-012;2024-07-21 11:26;2024-07-21 19:27;8.0;restriccion de proceso por acido sulfhidrico;Alto H2S / endulzadora fuera;4.194;Seguridad
+EV-00071;FL-004;27/07/2024 05:41;27/07/2024 22:46;17.1;paro y arranque de planta;Alto H2S;14.587;Ingenieria
+EV-00072;FL-009;2024-07-28 12:50;2024-07-29 02:25;13.6;paro de compresor;Paro de compresor;3.869;Mantenimiento
+EV-00073;FL-014;2024-07-28 23:14;2024-07-29 09:48;10.6;sin infraestructura para manejo de gas;;2.581;Operacion
+EV-00074;FL-017;2024-07-29 16:18;2024-07-31 15:19;47.0;disparo de compresor por vibracion;;8.239;Ingenieria
+EV-00075;FL-011;30/07/2024 19:21;31/07/2024 22:11;26.8;restriccion de proceso por acido sulfhidrico;Alto H2S / endulzadora fuera;19.568;Seguridad
+EV-00076;FL-014;02/08/2024 13:11;02/08/2024 22:42;9.5;restriccion en gasoducto;;5.673;Seguridad
+EV-00077;FL-016;2024-08-02 14:59;2024-08-03 21:11;30.2;falla en ervicios auxiliares;;10.143;Seguridad
+EV-00078;FL-016;03/08/2024 03:56 AM;04/08/2024 12:39 PM;32.7;interrupcion de suministro de vapor;Arranque / paro de planta;8.966;Ingenieria
+EV-00079;FL-013;04/08/2024 14:50;06/08/2024 08:53;42.0;falla en servicios auxiliares ;;15.286;Operacion
+EV-00080;FL-007;06/08/2024 20:19;07/08/2024 20:21;24.0;alivio de presion por seguridad;;8.830;Seguridad
+EV-00081;FL-005;2024-08-07 08:39;2024-08-07 22:06;13.5;puesta en marcha;Arranque / paro de planta;4.900;Operacion
+EV-00082;FL-006;13/08/2024 12:38;en curso;31 hrs;Paro compresor CG-2;Paro de compresor;11.887;Seguridad
+EV-00083;FL-006;20/08/2024 14:17;20/08/2024 21:41;7.4;disparo de compresor por vibracion;Paro de compresor;0.861;Ingenieria
+EV-00084;FL-015;2024-08-23 08:13;2024-08-24 11:28;27 hrs;resriccion en gasoducto;Falta de infraestructura / ducto saturado;11.010;Operacion
+EV-00085;FL-002;25/08/2024 01:14 PM;26/08/2024 01:57 AM;12.7;paro por emergencia;Emergencia / seguridad;6.348;Mantenimiento
+EV-00086;FL-004;2024-08-29 02:47;2024-08-29 17:45;15.0;disparo de compresor por vibracion ;;17,234;Operacion
+EV-00087;FL-001;03/09/2024 19:50;04/09/2024 05:56;10.1;paro por emergencia;;13.571;Ingenieria
+EV-00088;FL-016;2024-09-04 23:43;2024-09-07 22:29;70.8;DESFOGUE POR EMERGENCIA;Emergencia / seguridad;27.465;Seguridad
+EV-00089;FL-009;2024-09-09 05:50;2024-09-09 12:08;6.3;DUCTO SATURADO ;;0.498;Ingenieria
+EV-00090;FL-003;09/09/2024 06:17;;6.4;paro programado por mantenimiento;Mantenimiento programado;1,419;Operacion
+EV-00091;FL-017;12/09/2024 06:44 PM;19/09/2024 04:56 PM;166.2;compresor fuera de servicio;Paro de compresor;44.288;Ingenieria
+EV-00092;FL-004;2024-09-21 04:14;2024-09-21 09:42;5.5;mtto prog. de planta;Mantenimiento programado;6.989;Seguridad
+EV-00093;FL-016;21/09/2024 17:50;22/09/2024 13:08;19.3;mtto prog. de panta;;4.415;Seguridad
+EV-00094;FL-015;2024-10-04 01:33;2024-10-08 03:37;98.1;PARO DE COMPRESOR;Paro de compresor;9.135;Seguridad
+EV-00095;FL-006;08/10/2024 02:00;08/10/2024 18:55;16.9;flla electrica;;4.200;Operacion
+EV-00096;FL-013;08/10/2024 08:16;08/10/2024 23:27;15.2;interrupcion d esuministro de vapor;Falla electrica / servicios;15.319;Mantenimiento
+EV-00097;FL-005;2024-10-10 03:29;2024-10-11 01:46;22.3;ducto saturado;Falta de infraestructura;18.086;Mantenimiento
+EV-00098;FL-012;2024-10-11 02:15;2024-10-18 04:11;169.9;falla compresor de gas;Paro de compresor;89.025;Mantenimiento
+EV-00099;FL-008;2024-10-12 04:38;2024-10-12 11:22;6.7;RESTRICCION EN GASODUCTO;;2.689;Operacion
+EV-00100;FL-013;2024-10-14 05:04;2024-10-16 07:37;50.6;falla electrica;;39.685;Ingenieria
+EV-00101;FL-004;14/10/2024 06:45 PM;16/10/2024 08:55 PM;50.2;ducto saturado;Falta de infraestructura;48,696;Ingenieria
+EV-00102;FL-001;14/10/2024 18:58;15/10/2024 07:56;13.0;paro de compresor;;21.023;Ingenieria
+EV-00103;FL-015;2024-10-17 11:47;2024-10-18 03:51;16.1;sin infraestructura para manejo de gas;Mantenimiento programado;2.880;Operacion
+EV-00104;FL-009;24/10/2024 03:06;24/10/2024 11:41;8.6;falla electrica;Falla electrica / servicios;1.335;Seguridad
+EV-00105;FL-015;2024-10-24 08:48;2024-10-26 19:40;58.9;falla compresor de gas;Paro de compresor;10,131;Seguridad
+EV-00106;FL-004;2024-10-29 16:27;2024-10-31 03:06;34.7;falla en servicios auxiliares;Falla electrica / servicios;45.316;Seguridad
+EV-00107;FL-009;2024-10-31 12:39;2024-11-01 12:14;1,0 dias;puesta en marcha;Falta de infraestructura / ducto saturado;4.847;Seguridad
+EV-00108;FL-004;2024-11-01 09:24;2024-11-02 04:46;19.4;capacidad de proceso insuficiente;Falta de infraestructura / ducto saturado;6,407;Mantenimiento
+EV-00109;FL-017;02/11/2024 00:21;02/11/2024 15:34;15.2;puesta en marcha;Arranque / paro de planta;1.383;Seguridad
+EV-00110;FL-003;2024-11-05 05:46;2024-11-07 22:15;64.5;paro programado  por mantenimiento;Mantenimiento programado;33.463;Ingenieria
+EV-00111;FL-016;05/11/2024 08:23;09/11/2024 10:20;98 hrs;paro de compresor;Paro de compresor;22.052;Mantenimiento
+EV-00112;FL-017;2024-11-05 15:33;2024-11-11 03:59;;ALIVIO DE PRESION POR SEGURIDAD;;18,571;Seguridad
+EV-00113;FL-001;2024-11-11 09:55;2024-11-11 15:43;5.8;falla electrica;;4.097;Mantenimiento
+EV-00114;FL-014;17/11/2024 20:54;20/11/2024 18:57;70.0;paro y arranque de planta;;49.665;Mantenimiento
+EV-00115;FL-015;2024-11-19 21:37;2024-11-21 13:53;40.3;falta de capacidad de transporte;Falta de infraestructura;4.818;Mantenimiento
+EV-00116;FL-003;26/11/2024 07:00;26/11/2024 18:26;11.4;mantenimiento preventivo;;7.371;Operacion
+EV-00117;FL-001;2024-11-27 18:19;2024-11-29 05:22;35.1;PARO COMPRESO RCG-2;FALLA ELECTRICA / SERVICIOS;16.394;Ingenieria
+EV-00118;FL-011;2024-11-29 20:35;2024-12-01 13:47;41 hrs;resstriccion de proceso por acido sulfhidrico;;31.003;Mantenimiento
+EV-00119;FL-006;2024-12-03 03:20;2024-12-04 06:41;27 hrs;falla en servicios auxiliares;Falla electrica / servicios;6.297;Seguridad
+EV-00120;FL-005;05/12/2024 07:38 PM;09/12/2024 09:08 AM;85.5;disparo de compresor por vibracion;;44.954;Mantenimiento
+EV-00121;FL-017;2024-12-09 00:13;2024-12-10 07:41;31.5;paro de compresor;Paro de compresor;8.437;Ingenieria
+EV-00122;FL-002;2024-12-09 22:18;2024-12-10 05:35;7 hrs;EVENTO DE SEGURIDAD EN INSTALACION;Emergencia / seguridad;3.910;Mantenimiento
+EV-00123;FL-003;13/12/2024 05:37;13/12/2024 13:11;0,3 dias;falla compresor de gas;;3.934;Mantenimiento
+EV-00124;FL-001;2024-12-13 07:48;2024-12-13 22:57;15.1;interrupcion de suministro de vapor;Falla electrica;24.931;Mantenimiento
+EV-00125;FL-004;2024-12-19 13:37;2024-12-19 11:37;2.0;ducto saturado;Falta de infraestructura / ducto saturado;2.294;Seguridad
+EV-00126;FL-007;19/12/2024 07:37 PM;21/12/2024 09:06 AM;37.5;ducto satuardo;;16.719;Mantenimiento
+EV-00127;FL-002;2024-12-20 08:30;2024-12-22 02:52;42.4;desfogue por emergencia;;35.912;Seguridad
+EV-00128;FL-011;2024-12-21 01:26;2024-12-21 22:06;20.7;compresor fuera de servicio;Paro de compresor;18.955;Mantenimiento
+EV-00129;FL-013;23/12/2024 03:15;23/12/2024 22:44;19.5;sin infraestructura para manejo de gas;;18.056;Ingenieria
+EV-00130;FL-006;27/12/2024 18:29;28/12/2024 09:27;15.0;evvento de seguridad en instalacion ;;2.989;Mantenimiento
+EV-00131;FL-015;2024-12-28 16:14;2024-12-28 19:50;3.6;falla electrica;;0.333;Seguridad
+EV-00132;FL-010;2024-12-30 09:30;2024-12-31 01:05;15.6;PUESTA EN MARCHA;;17.944;Operacion
+EV-00133;FL-007;2024-12-31 02:54;2024-12-31 10:47;8 hrs;ducto saturado;Falta de infraestructura / ducto saturado;6.368;Operacion
+EV-00134;FL-014;2025-01-02 02:23;2025-01-03 02:59;24.6;mtto prog. de planta ;;10.386;Operacion
+EV-00135;FL-013;04/01/2025 02:08 AM;04/01/2025 11:06 PM;21.0;capacidad de proceso insuficiente;;6,770;Ingenieria
+EV-00136;FL-015;05/01/2025 04:19;18/01/2025 17:02;324.7;arranque de planta;ARRANQUE / PARO DE PLANTA;103.991;Mantenimiento
+EV-00137;FL-006;08/01/2025 11:52 PM;09/01/2025 05:39 PM;17.8;Paro compresor CG-2;;5.641;Ingenieria
+EV-00138;FL-016;2025-01-11 06:45;2025-01-12 10:56;28.2;paro programado por mantenimiento ;Emergencia / seguridad;13.737;Seguridad
+EV-00139;FL-009;2025-01-11 19:46;2025-01-11 23:40;3.9;evento de seguridad en instalacion;Emergencia / seguridad;0,802;Ingenieria
+EV-00140;FL-010;12/01/2025 17:38;13/01/2025 03:38;10.0;mantenimiento programado;Mantenimiento programado;3.272;Ingenieria
+EV-00141;FL-002;13/01/2025 07:16 AM;14/01/2025 05:44 AM;22.5;mantenimiento preventivo;Arranque / paro de planta;9.670;Seguridad
+EV-00142;FL-015;2025-01-13 15:33;2025-01-14 11:31;20.0;mantenimiento preventivo;Mantenimiento programado;6.212;Mantenimiento
+EV-00143;FL-013;2025-01-14 17:43;2025-01-16 12:49;43.1;ducto saturado;Falla electrica / servicios;15.318;Operacion
+EV-00144;FL-003;2025-01-18 04:45;2025-01-18 19:11;14.4;mantenimiento preventivo;;8.625;Seguridad
+EV-00145;FL-014;2025-01-20 02:41;2025-01-21 18:28;39.8;restriccion en gasoducto;;18.841;Ingenieria
+EV-00146;FL-016;2025-01-22 15:54;2025-01-24 13:19;45.4;puesta en marcha;;7.874;Ingenieria
+EV-00147;FL-006;2025-01-26 15:40;2025-01-30 15:40;96.0;paro de compresor;Paro de compresor;27.737;Seguridad
+EV-00148;FL-007;2025-01-27 22:29;2025-01-28 06:21;7.9;mantenimiento programado ;;5.696;Mantenimiento
+EV-00149;FL-010;03/02/2025 12:30 AM;03/02/2025 11:12 AM;;Paro compresor CG-2;;4.501;Operacion
+EV-00150;FL-017;08/02/2025 08:04;08/02/2025 16:08;8.1;MANTENIMIENTOO PREVENTIVO;;3.259;Operacion
+EV-00151;FL-009;12/02/2025 14:55;13/02/2025 10:00;19.1;falla electrica;FALLA ELECTRICA / SERVICIOS;1.866;Operacion
+EV-00152;FL-013;2025-02-13 09:21;2025-02-18 16:30;127.2;paro y arranque de planta;Arranque / paro de planta;113.941;Seguridad
+EV-00153;FL-015;2025-02-13 22:40;2025-02-14 19:48;;restriccion en gasodcuto;;2.295;Seguridad
+EV-00154;FL-001;17/02/2025 15:45;19/02/2025 06:23;38.6;Paro compresor CG-2;;31.467;Operacion
+EV-00155;FL-005;2025-02-21 17:45;2025-02-22 23:46;30.0;fallla electrica;Falla electrica / servicios;7.688;Mantenimiento
+EV-00156;FL-005;2025-02-22 13:25;2025-02-24 07:46;42.3;peridda de energia electrica;Falla electrica / servicios;26.564;Seguridad
+EV-00157;FL-003;2025-02-22 13:26;2025-02-25 14:43;73.3;mantenimiento progrmaado;;39.793;Ingenieria
+EV-00158;FL-009;2025-02-27 18:07;2025-02-28 04:52;10.7;falta de capacidad de transporte;FALTA DE INFRAESTRUCTURA / DUCTO SATURADO;2.841;Mantenimiento
+EV-00159;FL-011;03/03/2025 21:34;06/03/2025 19:34;70.0;perdida de energia electrica;;45.966;Operacion
+EV-00160;FL-010;07/03/2025 10:51;07/03/2025 13:07;2.3;puessta en marcha;Mantenimiento programado;2.207;Seguridad
+EV-00161;FL-008;08/03/2025 18:20;;32.0;arranque de planta;Arranque;11.560;Mantenimiento
+EV-00162;FL-012;2025-03-10 15:13;2025-03-14 08:27;89.2;mtto prog. de planta;;25.297;Mantenimiento
+EV-00163;FL-017;10/03/2025 16:58;12/03/2025 03:05;34.1;paro por emergencia;Emergencia / seguridad;6.519;Mantenimiento
+EV-00164;FL-010;2025-03-11 21:06;2025-03-12 22:24;25.3;restriccion de proceso por acido sulfhidrico;Alto H2S;30.884;Operacion
+EV-00165;FL-018;12/03/2025 12:26 PM;15/03/2025 07:34 PM;79.1;PERDIDA DE ENERGIA ELECTRICA ;;8,014;Ingenieria
+EV-00166;FL-012;2025-03-14 15:46;2025-03-15 08:20;16.6;planta endulzadora en paro;Alto H2S;10.583;Mantenimiento
+EV-00167;FL-013;2025-03-15 19:15;2025-03-16 14:54;;perdida de energia electrica;Falla electrica / servicios;5.887;Mantenimiento
+EV-00168;FL-013;2025-03-15 21:17;2025-03-16 20:21;23.1;restriccion en gasoducto;Falta de infraestructura / ducto saturado;16,538;Operacion
+EV-00169;FL-017;2025-03-16 16:55;2025-03-17 04:27;0,5 dias;COMRPESOR FUERA DE SERVICIO;Paro de compresor;3.783;Ingenieria
+EV-00170;FL-003;16/03/2025 23:57;18/03/2025 06:49;30.9;mantenimiento preventivo;;16.591;Seguridad
+EV-00171;FL-003;2025-03-21 15:26;2025-03-23 13:16;1,9 dias;Paro compresor CG-2;;18.984;Ingenieria
+EV-00172;FL-016;22/03/2025 03:47;22/03/2025 10:40;6.9;sin infraestructura para manejo de gas;Falta de infraestructura / ducto saturado;2.207;Operacion
+EV-00173;FL-017;30/03/2025 15:35;01/04/2025 14:59;47.4;ducto saturado;;9.163;Operacion
+EV-00174;FL-011;2025-04-03 00:12;2025-04-03 21:16;21.1;endulzadora fuera de operacion;Alto H2S;7.193;Operacion
+EV-00175;FL-005;2025-04-07 01:47;2025-04-09 14:24;60.6;alivio de presion por seguridad;;54.984;Operacion
+EV-00176;FL-010;08/04/2025 15:33;09/04/2025 05:15;13.7;planta endulzadora en paro ;;19.428;Mantenimiento
+EV-00177;FL-007;11/04/2025 03:33;12/04/2025 15:28;35.9;disparo de compresor por vibracion;Paro de compresor;9.766;Operacion
+EV-00178;FL-013;14/04/2025 06:35;14/04/2025 17:18;10.7;paro y arranque de planta;Emergencia / seguridad;3.832;Ingenieria
+EV-00179;FL-018;2025-04-14 06:36;2025-04-16 12:19;2,2 dias;compresor fuera ed servicio;Paro de compresor;3.679;Seguridad
+EV-00180;FL-014;19/04/2025 12:03 AM;19/04/2025 12:39 PM;12.6;restriccion en gasoducto;;8.897;Seguridad
+EV-00181;FL-004;20/04/2025 19:21;21/04/2025 00:22;5.0;evento de seguridad en instalacion;Falta de infraestructura / ducto saturado;6.602;Seguridad
+EV-00182;FL-009;20/04/2025 19:36;22/04/2025 03:31;31.9;Paro compresor CG-2;;6.770;Mantenimiento
+EV-00183;FL-004;2025-04-21 16:41;2025-04-24 02:19;57.6;PARO COMPRESOR CG-2 ;Paro de compresor;62.459;Operacion
+EV-00184;FL-007;23/04/2025 05:17;24/04/2025 06:04;24.8;sin inffraestructura para manejo de gas;;17,774;Operacion
+EV-00185;FL-001;26/04/2025 03:00 AM;27/04/2025 12:30 AM;21.5;disparo de compresor por vibracion;Paro de compresor;38.335;Ingenieria
+EV-00186;FL-016;30/04/2025 04:42;30/04/2025 20:32;15.8;falla compresor de gas ;Paro de compresor;3,577;Ingenieria
+EV-00187;FL-011;2025-05-01 03:37;2025-05-09 12:09;200.5;endulzadora fuera de operacion;;143.898;Ingenieria
+EV-00188;FL-010;2025-05-01 20:21;2025-05-02 12:30;16.2;restriccion de proceso por acido sulfhidrico;;5.472;Operacion
+EV-00189;FL-001;2025-05-03 00:20;2025-05-03 08:37;8.3;Paro compresor CG-2;;12.353;Mantenimiento
+EV-00190;FL-009;2025-05-13 02:25;2025-05-13 08:06;5.7;Paro compresor CG-2;;1,055;Ingenieria
+EV-00191;FL-009;2025-05-14 13:43;2025-05-16 02:22;36.6;mtto prog. de planta;;11.224;Ingenieria
+EV-00192;FL-007;2025-05-15 20:44;2025-05-17 13:46;41.0;mtto prog. de planta;;8.913;Operacion
+EV-00193;FL-011;18/05/2025 00:22;18/05/2025 11:31;;perdida de energia electrica;;6.167;Ingenieria
+EV-00194;FL-002;18/05/2025 00:49;18/05/2025 21:55;21.1;falla compresor de gas;;24.057;Operacion
+EV-00195;FL-007;24/05/2025 02:18;24/05/2025 06:04;3.8;falla en servicios auxiliares;;1.187;Seguridad
+EV-00196;FL-006;26/05/2025 08:35 PM;28/05/2025 05:36 PM;45.0;mtto prog. de planta;Mantenimiento programado;12.529;Mantenimiento
+EV-00197;FL-014;2025-05-27 14:55;2025-05-29 13:38;46.7;paro programado por mantenimiento ;;11.993;Mantenimiento
+EV-00198;FL-017;2025-05-28 05:29;2025-05-28 21:25;15.9;ducto saturado;;5.132;Operacion
+EV-00199;FL-017;2025-05-28 19:35;2025-05-28 10:20;9.3;Paro compresor CG-2;;3.100;Operacion
+EV-00200;FL-018;2025-05-28 18:46;2025-05-30 03:16;32.5;MTTO PROG. DE PLANTA;;3.581;Operacion
+EV-00201;FL-001;2025-05-30 20:22;2025-05-30 18:13;2.2;mantenimiento prevnetivo;Mantenimiento programado;3,221;Operacion
+EV-00202;FL-004;31/05/2025 01:37;31/05/2025 09:50;8.2;falla compresor de gas;;4.673;Operacion
+EV-00203;FL-016;01/06/2025 07:19;02/06/2025 11:15;27.9;paro programado por mantenimiento;;12,752;Mantenimiento
+EV-00204;FL-001;2025-06-03 00:20;2025-06-03 21:22;21.0;disparo de compresor por vibracion;;19.591;Seguridad
+EV-00205;FL-004;2025-06-04 20:56;2025-06-05 10:06;13.2;puestaa en marcha ;;5.338;Operacion
+EV-00206;FL-006;2025-06-05 08:43;2025-06-05 18:27;9.7;falla compresr de gas;Falta de infraestructura / ducto saturado;4.856;Operacion
+EV-00207;FL-013;2025-06-06 18:04;2025-06-08 13:24;43.3;mtto prog. de planta;;10.505;Ingenieria
+EV-00208;FL-009;2025-06-07 20:29;2025-06-09 03:13;30.7;ducto saturado;Falta de infraestructura;2.876;Seguridad
+EV-00209;FL-003;14/06/2025 05:59;14/06/2025 21:29;0,6 dias;Paro compresor CG-2;;5,638;Mantenimiento
+EV-00210;FL-013;2025-06-16 13:48;2025-06-17 03:32;13.7;ducto saturado;Falta de infraestructura / ducto saturado;3,088;Mantenimiento
+EV-00211;FL-018;2025-06-16 14:29;2025-06-17 12:38;22.1;mantenimiento programado;Mantenimiento programado;5,819;Ingenieria
+EV-00212;FL-003;2025-06-19 12:45;2025-06-21 01:17;36.5;capacidad de proceso insuficiente;;8,181;Ingenieria
+EV-00213;FL-004;2025-06-21 01:34;2025-06-21 15:57;14.4;paro de  compresor;Paro de compresor;5.914;Ingenieria
+EV-00214;FL-010;21/06/2025 23:30;22/06/2025 07:59;8.5;mantenimiento programado;Mantenimiento programado;3.342;Ingenieria
+EV-00215;FL-010;2025-06-23 05:33;2025-06-23 14:37;9.1;compresor fuer ade servicio ;Paro de compresor;4.217;Ingenieria
+EV-00216;FL-010;24/06/2025 08:26;24/06/2025 15:19;6.9;falla compresor de gas;;5.196;Operacion
+EV-00217;FL-012;2025-06-24 11:54;2025-06-24 20:10;8.3;mantenimiento preventivo ;Mantenimiento programado;5.615;Operacion
+EV-00218;FL-001;2025-06-29 00:03;2025-06-30 09:19;1,4 dias;paro por emergencia;Falla electrica / servicios;56.808;Seguridad
+EV-00219;FL-002;2025-07-01 01:13;2025-07-03 17:53;2,7 dias;Paro compresor CG-2;;70.575;Seguridad
+EV-00220;FL-015;2025-07-02 15:28;2025-07-03 00:33;9.1;disparo de compresor por vibracion;Paro de compresor;1.452;Mantenimiento
+EV-00221;FL-017;2025-07-05 04:08;2025-07-05 16:15;12.1;mtto prog. de planta;Mantenimiento programado;4.844;Seguridad
+EV-00222;FL-004;2025-07-06 01:26;2025-07-07 13:23;36.0;paro por emergencia;Emergencia;34.867;Mantenimiento
+EV-00223;FL-014;08/07/2025 03:51;08/07/2025 18:48;14.9;RESTRICCION EN GASODUCTO;Falta de infraestructura / ducto saturado;5,353;Ingenieria
+EV-00224;FL-018;2025-07-12 15:04;2025-07-19 13:24;166 hrs;falla en servicios auxiliares;Falla electrica;29.988;Ingenieria
+EV-00225;FL-009;16/07/2025 10:09;19/07/2025 12:22;74.2;compresor fuera de servicio;Paro de compresor;19.832;Ingenieria
+EV-00226;FL-004;18/07/2025 04:13;pendiente;9.9;mantenimiento preventivo;Mantenimiento programado;6.804;Ingenieria
+EV-00227;FL-017;2025-07-20 08:52;2025-07-20 20:58;12.1;mantenimiento programado;Mantenimiento programado;4.812;Mantenimiento
+EV-00228;FL-005;21/07/2025 15:02;21/07/2025 17:40;3 hrs;faalla compresor de gas;;0,500;Ingenieria
+EV-00229;FL-008;2025-08-01 10:15;2025-08-03 08:05;45.8;interrupcion de suministro de vapor;Falla electrica / servicios;16.318;Ingenieria
+EV-00230;FL-011;05/08/2025 03:10;14/08/2025 23:08;236.0;paro programado por mantenmiento;Mantenimiento programado;58,639;Mantenimiento
+EV-00231;FL-011;06/08/2025 06:15;11/08/2025 06:46;120.5;puesta en marcha;;65.467;Ingenieria
+EV-00232;FL-006;2025-08-07 01:07;2025-08-07 19:19;18.2;FALLA COMPRESOR DEG AS;;9.427;Seguridad
+EV-00233;FL-009;2025-08-08 12:08;2025-08-12 15:13;99.1;Pao compresor CG-2;;8.968;Mantenimiento
+EV-00234;FL-002;2025-08-09 05:01;2025-08-09 19:25;14 hrs;falla en serviios auxiliares;FALLA ELECTRICA / SERVICIOS;5.282;Seguridad
+EV-00235;FL-002;2025-08-17 13:51;2025-08-20 04:23;62.5;falla compresor de gas;;19,257;Operacion
+EV-00236;FL-015;18/08/2025 04:48 PM;19/08/2025 05:46 AM;13.0;pro por emergencia;Emergencia / seguridad;4.740;Seguridad
+EV-00237;FL-001;21/08/2025 02:40 PM;22/08/2025 06:45 PM;1,2 dias;mantenimiento programado;Mantenimiento programado;12.324;Mantenimiento
+EV-00238;FL-007;22/08/2025 05:48 AM;22/08/2025 02:14 PM;8.4;mtto prog. de planta;;2.495;Ingenieria
+EV-00239;FL-006;2025-08-24 20:25;2025-08-27 04:23;56.0;Paro compresor CG-2;;22.422;Seguridad
+EV-00240;FL-018;2025-08-26 11:11;2025-08-27 23:24;36.2;FALTA DE CAPACIDAD DE TRANSPORTE;Falta de infraestructura / ducto saturado;3.910;Operacion
+EV-00241;FL-007;2025-08-28 19:26;2025-08-29 13:13;17.8;interrupcion de suministro de vapor;;7,223;Operacion
+EV-00242;FL-006;30/08/2025 21:29;31/08/2025 12:42;15.2;paro programado por mantenimiento;;2.601;Operacion
+EV-00243;FL-017;2025-08-31 00:31;2025-09-04 01:46;97.3;paro y arranque de planta;;19,577;Ingenieria
+EV-00244;FL-005;2025-09-02 07:34;2025-09-03 08:16;24.7;desfogue por emergencia;EMERGENCIA / SEGURIDAD;17.160;Seguridad
+EV-00245;FL-007;2025-09-03 14:28;2025-09-04 06:12;16 hrs;FALLA ELECTRICA;Falla electrica / servicios;4.636;Seguridad
+EV-00246;FL-014;2025-09-05 13:44;2025-09-18 00:24;298.7;capacidad de proceso insuficiente;Falta de infraestructura / ducto saturado;192,939;Seguridad
+EV-00247;FL-006;2025-09-06 02:30;2025-09-06 13:09;10.6;mantenimiento prevenivo;;1.473;Seguridad
+EV-00248;FL-012;2025-09-09 09:27;2025-09-10 05:08;19.7;perdida de  energia electrica;Falla electrica / servicios;7.050;Ingenieria
+EV-00249;FL-012;2025-09-11 00:36;2025-09-13 16:55;64.3;alto contenido de H2S;;37.959;Seguridad
+EV-00250;FL-010;2025-09-17 00:30;2025-09-19 10:12;;desfogue por emergencia;Emergencia / seguridad;23.923;Ingenieria
+EV-00251;FL-015;2025-09-20 10:57;2025-09-21 16:01;29.1;DUCTO SATURADO;Falta de infraestructura;11.176;Operacion
+EV-00252;FL-006;27/09/2025 06:55 AM;28/09/2025 01:32 AM;18.6;Paro compresor CG-2;Paro de compresor;7.257;Ingenieria
+EV-00253;FL-015;2025-09-28 01:16;2025-09-29 01:40;24.4;capacidad de proceso insuficiente;;3.995;Mantenimiento
+EV-00254;FL-004;2025-10-12 03:49;2025-10-12 17:57;14.1;compresor fuera de servicio;Alto H2S;15.361;Seguridad
+EV-00254;FL-004;2025-10-12 03:49;2025-10-12 17:57;14.1;compresor fuera de servicio;Alto H2S;15.361;Seguridad
+EV-00255;FL-011;12/10/2025 04:36;12/10/2025 23:00;18.4;restriccion de proceso por acido sulfhidrico;ALTO H2S / ENDULZADORA FUERA;19.948;Mantenimiento
+EV-00256;FL-002;13/10/2025 13:44;14/10/2025 06:38;16.9;paro de compresor;;5.224;Seguridad
+EV-00257;FL-003;2025-10-15 05:00;2025-10-14 12:44;16.3;falla compresor de gas;Paro de compresor;2.997;Ingenieria
+EV-00258;FL-004;2025-10-18 18:19;2025-10-19 23:43;29.4;compresor fuera de servicio;;40.923;Ingenieria
+EV-00259;FL-001;2025-10-21 06:39;2025-10-21 17:08;10.5;paro programado por mantenimiento;;3.020;Ingenieria
+EV-00260;FL-012;25/10/2025 14:49;en curso;26.6;endulzadora fuera de operacion;;18.933;Mantenimiento
+EV-00261;FL-011;26/10/2025 09:30;28/10/2025 09:52;48.4;ENDULZADORA FUERA DE OPERACION;;17.741;Operacion
+EV-00262;FL-013;2025-10-26 17:26;2025-10-27 14:36;21.2;ducto saturado;Falta de infraestructura / ducto saturado;20.933;Operacion
+EV-00263;FL-003;2025-10-30 21:08;2025-10-31 08:26;11.3;DESFOGUE POR EMERGENCIA;Emergencia / seguridad;1.090;Ingenieria
+EV-00264;FL-015;2025-10-31 22:11;2025-11-01 03:03;5 hrs;RESTRICCION EN GASODUCTO;Falta de infraestructura / ducto saturado;0.861;Ingenieria
+EV-00265;FL-012;2025-11-01 05:35;2025-11-02 22:59;41.4;desfogue por emergencia;;11.390;Seguridad
+EV-00266;FL-017;2025-11-01 12:32;2025-11-04 04:49;2,7 dias;puesta en marcha;Arranque / paro de planta;25.173;Operacion
+EV-00266;FL-017;2025-11-01 12:32;2025-11-04 04:49;2,7 dias;puesta en marcha;Arranque / paro de planta;25.173;Operacion
+EV-00267;FL-008;2025-11-03 07:33;2025-11-04 13:38;1,3 dias;compresor fuera de servicio;;11.187;Ingenieria
+EV-00268;FL-009;2025-11-07 11:22;2025-11-08 06:31;19.2;mantenimiento preevntivo;;2.916;Ingenieria
+EV-00269;FL-011;2025-11-10 05:15;2025-11-10 22:30;17.2;mtto prog. de planta ;MANTENIMIENTO PROGRAMADO;10.796;Ingenieria
+EV-00270;FL-005;2025-11-12 18:37;2025-11-13 04:24;9.8;mantenimiento programado;Mantenimiento programado;3.400;Operacion
+EV-00271;FL-009;2025-11-13 07:13;2025-11-14 05:32;22.3;DUCTO SATURADO;;5.163;Seguridad
+EV-00272;FL-002;2025-11-17 03:36;2025-11-17 16:29;12.9;mantenimiento preventivo;Mantenimiento programado;5.038;Seguridad
+EV-00273;FL-012;20/11/2025 22:33;23/11/2025 05:54;55 hrs;capacidad de proceso insuficiente;FALTA DE INFRAESTRUCTURA / DUCTO SATURADO;36.592;Mantenimiento
+EV-00274;FL-012;2025-11-22 05:18;2025-11-22 11:17;;interrupcion de suministro de vaapor;Falla electrica / servicios;1.213;Operacion
+EV-00275;FL-014;23/11/2025 03:46;27/11/2025 01:55;94 hrs;Paroc ompresor CG-2;;51.396;Ingenieria
+EV-00276;FL-001;2025-11-30 22:23;2025-12-02 16:04;41.7;disparo de compresor por vibrcaion;PARO DE COMPRESOR;6.469;Operacion
+EV-00277;FL-015;01/12/2025 05:27;01/12/2025 23:02;17.6;restriccion en gasoducto;;3.448;Operacion
+EV-00278;FL-008;01/12/2025 06:53;02/12/2025 14:52;32.0;falla en servicios auxiliares;;4.001;Seguridad
+EV-00279;FL-012;05/12/2025 21:06;07/12/2025 03:23;30.3;compresor fuera de servicio;Paro de compresor;9.588;Operacion
+EV-00280;FL-018;2025-12-07 10:47;2025-12-07 19:10;8.4;puesta en marcha;ARRANQUE / PARO DE PLANTA;0,544;Mantenimiento
+EV-00281;FL-004;2025-12-14 00:42;2025-12-14 21:33;20.8;mtto prog. de planta;Mantenimiento programado;7.192;Operacion
+EV-00282;FL-007;17/12/2025 21:12;16/12/2025 04:51;40.3;paro y arranque de planta;Arranque / paro de planta;14.674;Seguridad
+EV-00283;FL-018;2025-12-22 12:27;2025-12-23 07:39;19.2;falla en servicios auxiliares;;1,534;Ingenieria
+EV-00284;FL-017;2025-12-25 09:54;2025-12-27 10:52;49.0;disparo de compresor por vibracion;;7.392;Ingenieria
+EV-00285;FL-010;2025-12-25 20:35;2025-12-26 09:03;12.5;planta endulzadora en paro;Alto H2S / endulzadora fuera;14.210;Operacion
+EV-00286;FL-014;05/01/2026 15:01;06/01/2026 18:57;27.9;MANTENIMEINTO PREVENTIVO;;15.395;Ingenieria
+EV-00287;FL-004;2026-01-12 06:26;2026-01-13 17:35;35.2;compresor fuera de servicio;;28.929;Seguridad
+EV-00288;FL-007;2026-01-13 06:11;2026-01-13 08:34;2 hrs;paro programado por mantenimiento;;1.526;Seguridad
+EV-00289;FL-012;17/01/2026 20:21;19/01/2026 21:23;49.0;restriccion de proceso por acido sulfhidrico;Alto H2S / endulzadora fuera;23.606;Seguridad
+EV-00290;FL-001;2026-01-18 17:18;2026-01-19 09:37;16.3;disparo de compresor por vibracion ;;9.727;Seguridad
+EV-00291;FL-009;21/01/2026 09:32 PM;23/01/2026 01:01 AM;27.5;compresor fuera de servcio ;;4.697;Operacion
+EV-00292;FL-007;23/01/2026 16:53;24/01/2026 00:11;7.3;paro y arranque deplanta;Emergencia / seguridad;1.753;Seguridad
+EV-00293;FL-015;25/01/2026 19:21;27/01/2026 00:04;28.7;mantenimientopreventivo ;Emergencia / seguridad;9,202;Ingenieria
+EV-00294;FL-011;25/01/2026 22:57;27/01/2026 07:10;32.2;restriccion de proceso por acido sulfhidrico;Alto H2S / endulzadora fuera;31.671;Mantenimiento
+EV-00295;FL-009;27/01/2026 19:57;28/01/2026 06:40;10.7;Paro compresor CG-2;Paro de compresor;1.817;Ingenieria
+EV-00296;FL-015;2026-01-29 05:29;2026-01-31 10:20;52.9;deesfogue por emergencia;;20.003;Seguridad
+EV-00297;FL-015;2026-02-01 07:14;2026-02-11 02:59;235.8;sin infraestructura para manejo de gas;Arranque / paro de planta;75.681;Mantenimiento
+EV-00298;FL-006;02/02/2026 17:43;03/02/2026 13:40;20 hrs;disparo de compresor por vibracion;Paro de compresor;5.058;Ingenieria
+EV-00299;FL-009;2026-02-02 19:02;2026-02-03 13:05;18.0;mantenimiento programado ;Emergencia / seguridad;5.494;Ingenieria
+EV-00300;FL-008;02/02/2026 23:22;;12.0;capacidad de proceso insuficiente;;1.774;Mantenimiento
+EV-00301;FL-008;2026-02-03 03:58;2026-02-05 11:00;55.0;paro por emergencia;Emergencia / seguridad;26.688;Operacion
+EV-00302;FL-017;2026-02-07 11:47;2026-02-12 00:21;108.6;paro dee compresor;Paro de compresor;40.463;Seguridad
+EV-00303;FL-015;07/02/2026 02:32 PM;pendiente;105.2;restriccion en gasoducto ;Falta de infraestructura / ducto saturado;29.900;Seguridad
+EV-00304;FL-001;2026-02-10 01:31;2026-02-11 18:26;40.9;compresor fuera de servicio;;22.248;Mantenimiento
+EV-00305;FL-005;2026-02-10 14:39;2026-02-12 04:48;38.2;puesta en marcha;;23.729;Mantenimiento
+EV-00306;FL-005;2026-02-11 05:52;2026-02-11 12:11;6.3;desfogue por emergencia;Arranque;5.647;Operacion
+EV-00307;FL-017;12/02/2026 14:31;13/02/2026 08:45;18.2;desfogue por emegrencia;;6.100;Ingenieria
+EV-00308;FL-009;14/02/2026 18:36;15/02/2026 23:51;29.2;arranque de planta;;2.689;Seguridad
+EV-00309;FL-009;2026-02-17 18:41;2026-02-19 07:59;37.3;paro de compresor;Paro de compresor;10.032;Ingenieria
+EV-00310;FL-002;2026-02-19 22:58;2026-02-21 10:57;36.0;MTTO PROG. DE PLANTA;MANTENIMIENTO PROGRAMADO;8.338;Seguridad
+EV-00311;FL-011;20/02/2026 20:42;21/02/2026 20:47;24.1;alivio de presion por seguridad;Emergencia / seguridad;20.411;Operacion
+EV-00312;FL-018;2026-02-24 17:46;2026-02-26 13:04;43.3;compresor fuera de servicio;;4.875;Operacion
+EV-00313;FL-003;2026-02-25 01:04;2026-02-25 11:50;10.8;puesta en marcha;;0.692;Mantenimiento
+EV-00314;FL-017;25/02/2026 06:32 PM;26/02/2026 02:37 AM;8.1;puesta en marcha;;0.775;Seguridad
+EV-00315;FL-017;2026-02-27 11:32;pendiente;9.8;paro por emergencia;;3.047;Seguridad
+EV-00316;FL-014;2026-03-01 04:35;2026-03-07 09:15;148.7;ducto saturado;Falta de infraestructura / ducto saturado;51,378;Mantenimiento
+EV-00317;FL-003;2026-03-01 11:17;2026-03-03 14:54;51.6;ducto saturado;FALTA DE INFRAESTRUCTURA / DUCTO SATURADO;4.301;Ingenieria
+EV-00318;FL-018;02/03/2026 04:55 AM;02/03/2026 05:57 PM;0,5 dias;interrupcion de suministro de vapor;;3.578;Ingenieria
+EV-00319;FL-001;03/03/2026 15:37;04/03/2026 05:29;;puesta en marcha;;9.023;Seguridad
+EV-00320;FL-010;2026-03-05 17:45;2026-03-06 18:18;24.5;desfogue por emergencia;;27,452;Ingenieria
+EV-00321;FL-001;2026-03-10 23:01;2026-03-09 20:55;26 hrs;sin infraestructura para manejo de gas;;4.540;Mantenimiento
+EV-00322;FL-015;2026-03-13 10:44;2026-03-15 04:29;42 hrs;falta de capacidad de transporte;Falta de infraestructura / ducto saturado;11.577;Mantenimiento
+EV-00323;FL-001;2026-03-18 07:46;2026-03-19 01:10;17.4;compresor fuera de servicio;MANTENIMIENTO PROGRAMADO;9.167;Seguridad
+EV-00324;FL-002;22/03/2026 03:39;25/03/2026 05:37;74 hrs;mtto prog. de planta;Mantenimiento programado;17.269;Seguridad
+EV-00325;FL-008;27/03/2026 19:59;05/04/2026 19:14;215.3;interrupcion de suministro de vapor;;56.298;Seguridad
+EV-00326;FL-004;2026-03-30 05:48;2026-03-31 07:45;26.0;disparo de compresor por vibracion;;37.778;Operacion
+EV-00327;FL-013;2026-03-31 07:41;2026-03-31 13:44;6.1;sin infraestructura para manejo de gas;;3.448;Mantenimiento
+EV-00328;FL-009;2026-04-02 16:31;2026-04-03 10:31;18.0;paro programado por mantenimiento ;Paro de compresor;2.087;Ingenieria
+EV-00329;FL-018;2026-04-06 01:56;2026-04-03 15:13;58.7;PARO Y RARANQUE DE PLANTA ;Arranque / paro de planta;15.578;Operacion
+EV-00330;FL-009;2026-04-05 21:29;2026-04-06 06:13;8.7;desfogue por emergencia;Emergencia / seguridad;1.877;Ingenieria
+EV-00331;FL-007;06/04/2026 11:40;09/04/2026 14:21;74.7;compresor fuera de servicio;Arranque / paro de planta;37.214;Mantenimiento
+EV-00331;FL-007;06/04/2026 11:40;09/04/2026 14:21;74.7;compresor fuera de servicio;Arranque / paro de planta;37.214;Mantenimiento
+EV-00332;FL-003;09/04/2026 05:51;09/04/2026 16:19;10.5;interrupcion de suministro de vapor;Falla electrica / servicios;1.287;Operacion
+EV-00333;FL-011;2026-04-11 05:29;pendiente;48.6;endulzadora fuera de operacion;Alto H2S / endulzadora fuera;36,837;Seguridad
+EV-00334;FL-002;2026-04-16 00:33;2026-04-17 21:31;45.0;perdida de energia electrica ;Arranque / paro de planta;9,041;Seguridad
+EV-00335;FL-008;2026-04-16 22:38;2026-04-17 04:45;6.1;desfogue por emergencia;Emergencia;2.217;Seguridad
+EV-00336;FL-012;17/04/2026 21:15;20/04/2026 22:49;3,1 dias;desfogue por emergencia;Emergencia;12.338;Operacion
+EV-00337;FL-006;27/04/2026 20:50;28/04/2026 03:42;6.9;compresor fura de servicio ;Paro de compresor;3.094;Operacion
+EV-00338;FL-013;01/05/2026 08:15;07/05/2026 01:46;137.5;FALTA DE CAPACIDAD DE TRANSPORTE;Falta de infraestructura;119.820;Operacion
+EV-00339;FL-010;09/05/2026 14:34;10/05/2026 09:48;19.2;plant aendulzadora en paro;;17.183;Ingenieria
+EV-00340;FL-014;11/05/2026 08:48;13/05/2026 03:03;42.3;ducto saturado;Arranque / paro de planta;35.542;Seguridad
+EV-00341;FL-014;12/05/2026 10:20 AM;20/05/2026 06:24 AM;188.1;falla compresor de gas;;183.314;Seguridad
+EV-00342;FL-005;2026-05-14 00:13;2026-05-15 19:18;1,8 dias;mtto prog. de planta;Mantenimiento programado;18.110;Seguridad
+EV-00343;FL-005;2026-05-14 03:10;2026-05-14 08:35;5.4;mantenimiento proggramado;Mantenimiento programado;2.673;Mantenimiento
+EV-00344;FL-012;2026-05-18 01:34;2026-05-20 01:45;48.2;restriccion de proceso por acido sulfhidrico ;;15,287;Operacion
+EV-00345;FL-008;2026-05-20 04:44;2026-05-20 18:44;14.0;MANTENIMIENTO PROGRAMADO;Mantenimiento programado;7.082;Mantenimiento
+EV-00346;FL-011;2026-05-20 04:53;2026-05-20 14:37;9.7;restriccion de proceso por acido sulfhidrico ;;5.403;Ingenieria
+EV-00347;FL-008;2026-05-24 20:11;2026-05-25 06:56;10.8;compresor fuera de servicio;Paro de compresor;4.487;Operacion
+EV-00348;FL-004;26/05/2026 23:50;04/06/2026 11:54;204.1;paro y arranque de planta ;Arranque / paro de planta;70.951;Operacion
+EV-00349;FL-002;2026-05-27 05:12;2026-05-29 14:17;57.1;disparo de compresor por vibracion;Paro de compresor;8.423;Operacion
+EV-00350;FL-005;30/05/2026 05:37;31/05/2026 09:11;27.6;Paro compresor CG-2;;25,379;Mantenimiento
+EV-00351;FL-004;2026-06-03 01:49;2026-06-04 09:48;32.0;alivio de presion por seguridad;EMERGENCIA / SEGURIDAD;38.567;Operacion
+EV-00352;FL-001;04/06/2026 20:49;05/06/2026 09:47;;mantenimiento preventivo;Mantenimiento programado;5.262;Mantenimiento
+EV-00353;FL-008;2026-06-12 21:09;2026-06-14 15:21;42.2;mtto prog. de planta;;17.742;Ingenieria
+EV-00354;FL-017;2026-06-13 09:20;2026-06-14 10:02;24.7;alivio de presion por seguridad;Emergencia;5.294;Seguridad
+EV-00355;FL-013;15/06/2026 19:00;16/06/2026 14:45;19.7;desfogue por emergencia;Emergencia / seguridad;11.370;Mantenimiento
+EV-00356;FL-001;2026-06-15 23:23;2026-06-16 06:33;7.2;arranque de planta;Arranque;1.585;Mantenimiento
+EV-00357;FL-018;2026-06-16 18:30;2026-06-18 01:23;30.9;PARO PROGRAMADO POR MANTENIMIENTO;Mantenimiento programado;2.436;Ingenieria
+EV-00358;FL-015;24/06/2026 04:20;25/06/2026 08:56;28.6;ducto saturado;Alto H2S / endulzadora fuera;10.894;Ingenieria
+EV-00359;FL-004;27/06/2026 19:37;28/06/2026 08:07;12 hrs;perdida de energia electrica;Falla electrica;10.962;Operacion
+EV-00360;FL-003;28/06/2026 13:09;28/06/2026 17:31;4.4;puesta en marcha;Arranque / paro de planta;0.930;Seguridad
+EV-00361;FL-001;28/06/2026 14:51;30/06/2026 01:00;34.1;manteenimiento programado;;14.522;Mantenimiento
+EV-00362;FL-012;02/07/2026 11:10;04/07/2026 08:13;45.1;falla electrica ;Falla electrica / servicios;26.123;Operacion
+EV-00363;FL-011;03/07/2026 20:33;06/07/2026 09:54;61.3;mantenimiento preventivo;Mantenimiento programado;62.613;Seguridad
+EV-00364;FL-010;2026-07-05 23:14;2026-07-07 06:09;30.9;falla electrica;;37.038;Seguridad
+EV-00364;FL-010;2026-07-05 23:14;2026-07-07 06:09;30.9;falla electrica;;37.038;Seguridad
+EV-00365;FL-006;09/07/2026 12:49 AM;10/07/2026 05:11 AM;28.4;perida de energia electrica;;12,650;Seguridad
+EV-00366;FL-007;10/07/2026 20:37;13/07/2026 13:10;64.6;interrupcion de suministro de vapor;Falla electrica / servicios;20.594;Seguridad
+EV-00367;FL-004;2026-07-11 05:29;2026-07-11 17:49;12.3;sin infraestructura para manejo de gas;Falta de infraestructura / ducto saturado;13.956;Ingenieria
+EV-00368;FL-014;18/07/2026 01:42;18/07/2026 14:28;12.8;sin infraestructura para manejo de gas;;12,261;Ingenieria
+EV-00369;FL-009;2026-07-25 20:00;2026-07-26 19:26;23.4;arranque de planta;Falla electrica / servicios;4.443;Operacion
+EV-00370;FL-010;2026-07-25 20:38;2026-07-28 21:27;72.8;Paroo compresor CG-2;;130.879;Ingenieria
+EV-00371;FL-015;2026-07-27 00:25;2026-07-27 10:44;10.3;restriccion en gasoducto;FALTA DE INFRAESTRUCTURA / DUCTO SATURADO;4.342;Ingenieria
+EV-00372;FL-011;2026-07-31 21:38;2026-08-01 04:09;0,3 dias;endulzadora fuera de operacion;;2.900;Mantenimiento
+EV-00373;FL-012;11/08/2026 02:14;12/08/2026 07:02;28.8;alto contenido de H2S;;19.920;Seguridad
+EV-00374;FL-002;2026-08-11 22:29;2026-08-13 04:21;29.9;sin infraestruuctura para manejo de gas;FALTA DE INFRAESTRUCTURA / DUCTO SATURADO;10.558;Seguridad
+EV-00375;FL-007;2026-08-21 15:20;2026-08-23 23:48;56.5;mantenimiento preventivo;Mantenimiento programado;26.505;Mantenimiento
+EV-00376;FL-010;2026-08-24 19:53;;13 hrs;planta endulzadora en paro ;Alto H2S;19.852;Mantenimiento
+EV-00377;FL-010;25/08/2026 14:24;26/08/2026 12:13;21.8;falta de capacidad de transporte;;24.429;Operacion
+EV-00378;FL-002;2026-08-25 19:35;2026-08-27 20:36;49 hrs;ARRANQUE DE PPLANTA;Paro de compresor;9,077;Mantenimiento
+EV-00379;FL-017;2026-08-26 05:23;2026-08-27 18:36;37.2;sin infraestructura para manejo de gas ;;6.816;Operacion
+EV-00380;FL-009;2026-08-27 11:16;2026-08-28 20:14;33.0;mtto prog. de planta;Mantenimiento programado;9.974;Seguridad
+EV-00381;FL-004;2026-09-02 21:50;2026-09-15 05:24;295.6;falla compresor de gas;;166.153;Ingenieria
+EV-00382;FL-012;2026-09-10 03:37;2026-09-14 15:30;107.9;endulzadora fuera de operacion;Alto H2S / endulzadora fuera;19.636;Ingenieria
+EV-00383;FL-005;2026-09-12 00:46;2026-09-12 08:51;8.1;evento de seguridad en instalaccion;;3.316;Operacion
+EV-00384;FL-012;2026-09-12 09:26;2026-09-14 13:34;52.1;planta endulzadora en paro;;37.319;Operacion
+EV-00385;FL-014;2026-09-12 12:32;2026-09-13 07:17;19 hrs;paro y arranque de planta;;10.744;Operacion
+EV-00386;FL-014;2026-09-12 17:47;2026-09-14 09:01;39.2;ducto saturado;;30.385;Ingenieria
+EV-00387;FL-008;2026-09-14 01:11;2026-09-14 21:49;20.6;falla en servicios auxiliares;Falla electrica;3.161;Seguridad
+EV-00388;FL-012;18/09/2026 04:27;21/09/2026 02:08;69.7;restriccion de proceso por acido sulfhidrico ;;32.254;Ingenieria
+EV-00389;FL-005;2026-09-18 08:53;2026-09-19 00:59;16.1;ARRANQUE DE PLANTA;Arranque / paro de planta;4.882;Mantenimiento
+EV-00390;FL-010;2026-09-23 11:58;2026-09-24 06:42;18.7;PLANTA ENDULZADOAR EN PARO;Paro de compresor;33.675;Ingenieria
+EV-00391;FL-014;24/09/2026 14:12;25/09/2026 21:08;30.9;falla compresor de gas;PARO DE COMPRESOR;20.201;Seguridad
+EV-00392;FL-012;26/09/2026 05:41;27/09/2026 18:34;36.9;paro y arranque de planta;Arranque / paro de planta;24.848;Ingenieria
+EV-00393;FL-002;26/09/2026 17:44;28/09/2026 02:59;33.3;Paro compresor CG-2;Paro de compresor;13,758;Seguridad
+EV-00394;FL-005;03/10/2026 15:17;04/10/2026 10:45;19.5;paro de compresor;Paro de compresor;16.791;Seguridad
+EV-00395;FL-015;04/10/2026 01:01 PM;;44.9;sin infraestructura para manejo de gas;Falta de infraestructura;16.705;Operacion
+EV-00396;FL-005;06/10/2026 07:18;06/10/2026 20:47;14 hrs;mantenimiento preventivo;Paro de compresor;4.319;Seguridad
+EV-00397;FL-011;2026-10-08 23:31;2026-10-09 07:55;0,4 dias;ENDULZADORA FUERA DE OPERACION;Alto H2S / endulzadora fuera;4.914;Seguridad
+EV-00398;FL-006;2026-10-09 08:39;2026-10-10 11:07;26.5;falla compresor de gas;Paro de compresor;12.892;Operacion
+EV-00399;FL-004;2026-10-10 16:49;2026-10-11 03:29;10.7;mtto prog. de planta;Mantenimiento programado;9.533;Operacion
+EV-00400;FL-015;2026-10-16 12:11;2026-10-16 22:53;10.7;PARO Y ARRANQUE DE PLANTA;Arranque / paro de planta;2.568;Ingenieria
+EV-00401;FL-003;2026-10-17 19:32;2026-10-21 05:20;81.8;falla en servicios auxiliares;;11.685;Operacion
+EV-00402;FL-002;2026-10-18 18:49;;12.0;disparo de compresor por vibracion;;2.108;Ingenieria
+EV-00403;FL-009;18/10/2026 08:10 PM;22/10/2026 08:35 AM;84.4;evento de seguridad en instalacion;;8.417;Mantenimiento
+EV-00404;FL-009;2026-10-28 07:47;2026-10-29 00:26;16.6;FALLA COMPRESOR DE GAS;PARO DE COMPRESOR;2.369;Seguridad
+EV-00405;FL-007;28/10/2026 10:16;28/10/2026 19:27;9.2;perdida de energia eectrica;Falta de infraestructura / ducto saturado;7,341;Mantenimiento
+EV-00406;FL-003;28/10/2026 11:53 PM;29/10/2026 12:56 PM;0,5 dias;mantenimiento programado;Emergencia / seguridad;2.845;Ingenieria
+EV-00407;FL-002;29/10/2026 04:12;30/10/2026 14:43;34 hrs;FALLA EN SERVICIOS AUXILIARES;Falla electrica;3.132;Seguridad
+EV-00408;FL-011;2026-11-01 05:11;2026-11-03 04:53;47.7;PERDIDA DE ENERGIA ELECTRICA;Arranque;14.302;Seguridad
+EV-00409;FL-009;2026-11-01 07:14;;13.8;mantenimiento programado;;3.182;Operacion
+EV-00410;FL-001;2026-11-09 06:43;2026-11-09 18:22;11.6;DISPARO DE COMPRESOR POR VIBRACION;Alto H2S / endulzadora fuera;5.221;Ingenieria
+EV-00411;FL-002;2026-11-09 22:55;2026-11-13 14:53;88.0;compresor fuera de servicio;;31.259;Mantenimiento
+EV-00412;FL-007;2026-11-10 23:09;2026-11-13 13:26;62.3;paro programado por mantenimiento;Alto H2S / endulzadora fuera;20,965;Operacion
+EV-00413;FL-012;2026-11-10 23:22;2026-11-13 03:50;2,2 dias;mantenimiento programado ;;19.593;Ingenieria
+EV-00414;FL-010;14/11/2026 06:33 PM;16/11/2026 04:39 PM;46.1;mantenimiento preventivo ;;36.645;Seguridad
+EV-00415;FL-018;2026-11-15 08:14;2026-11-16 01:41;17.4;desfogue por emergencia;ALTO H2S / ENDULZADORA FUERA;1.251;Mantenimiento
+EV-00416;FL-004;21/11/2026 13:35;23/11/2026 19:38;54.1;mantenimiento programado;MANTENIMIENTO PROGRAMADO;31.881;Mantenimiento
+EV-00417;FL-008;2026-11-26 20:38;2026-11-25 13:38;31.0;paro programado por mantenimiento;MANTENIMIENTO PROGRAMADO;8.911;Mantenimiento
+EV-00418;FL-011;2026-11-26 10:10;2026-12-01 07:08;117.0;Parocompresor CG-2;Falla electrica;11.732;Mantenimiento

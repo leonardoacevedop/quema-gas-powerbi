@@ -1,0 +1,15 @@
+indicador,valor,unidad,anio,tipo,fuente,url,nota
+flaring_global,167,bcm,2025,publicado,World Bank Global Gas Flaring Tracker 2026,https://www.worldbank.org/en/programs/gasflaringreduction/publication/2026-global-gas-flaring-tracker-report,mas alto desde 2019; tercer aumento anual consecutivo
+flaring_global,157,bcm,2024,publicado,World Bank Global Gas Flaring Tracker 2026 (PDF),https://thedocs.worldbank.org/en/doc/b34e0c054bb3fe3695e70154c28eef3f-0400072026/original/Global-Gas-FlaringTracker-June-23-2026.pdf,la pagina de datos del Banco Mundial lista 151 para 2024: serie revisada; resolver al descargar el Excel
+flaring_global,148,bcm,2023,publicado,World Bank - Global flaring data,https://www.worldbank.org/en/programs/gasflaringreduction/global-flaring-data,verificar contra el Excel
+flaring_global,139,bcm,2022,publicado,World Bank - Global flaring data,https://www.worldbank.org/en/programs/gasflaringreduction/global-flaring-data,verificar contra el Excel
+flaring_global,144,bcm,2021,publicado,World Bank - Global flaring data,https://www.worldbank.org/en/programs/gasflaringreduction/global-flaring-data,verificar contra el Excel
+intensidad_global,5.4,m3/bbl,2025,publicado,World Bank Global Gas Flaring Tracker 2026 (PDF),https://thedocs.worldbank.org/en/doc/b34e0c054bb3fe3695e70154c28eef3f-0400072026/original/Global-Gas-FlaringTracker-June-23-2026.pdf,
+mexico_cambio_volumen,2.1,bcm,2025,publicado,World Bank Global Gas Flaring Tracker 2026 (PDF),https://thedocs.worldbank.org/en/doc/b34e0c054bb3fe3695e70154c28eef3f-0400072026/original/Global-Gas-FlaringTracker-June-23-2026.pdf,+28% vs 2024
+mexico_intensidad_2024,11.3,m3/bbl,2024,publicado,World Bank Global Gas Flaring Tracker 2026 (PDF),https://thedocs.worldbank.org/en/doc/b34e0c054bb3fe3695e70154c28eef3f-0400072026/original/Global-Gas-FlaringTracker-June-23-2026.pdf,
+mexico_intensidad_2025,15.4,m3/bbl,2025,publicado,World Bank Global Gas Flaring Tracker 2026 (PDF),https://thedocs.worldbank.org/en/doc/b34e0c054bb3fe3695e70154c28eef3f-0400072026/original/Global-Gas-FlaringTracker-June-23-2026.pdf,casi el triple del promedio global
+mexico_flaring_2024,7.5,bcm,2024,derivado,Calculo propio: 2.1 / 0.28,,NO publicado; reemplazar con el Excel oficial
+mexico_flaring_2025,9.6,bcm,2025,derivado,Calculo propio: 7.5 + 2.1,,NO publicado; reemplazar con el Excel oficial
+valor_gas_quemado,54,USD miles de millones,2025,publicado,World Bank press release 23-jun-2026,https://www.worldbank.org/en/news/press-release/2026/06/23/global-gas-flaring-rises-energy-security,con precios de EUA/Europa/Asia
+emisiones_flaring,429,Mt CO2e,2025,publicado (via prensa),Argus Media sobre el Tracker 2026,https://www.argusmedia.com/en/news-and-insights/latest-market-news/2843132-global-gas-flaring-rises-again-in-2025-world-bank,incluye ~50 Mt CO2 por metano sin quemar
+ranking_mexico_2024,5,posicion,2024,publicado,World Bank - Global flaring data,https://www.worldbank.org/en/programs/gasflaringreduction/global-flaring-data,entre los 9 paises que suman 83% del flaring

@@ -1,0 +1,36 @@
+mes,precio_usd_mmbtu,origen
+2024-01,3.25,real_EIA_FRED
+feb-24,$2.63,sintetico
+03/2024,1.51,real_EIA_FRED
+2024-04,$1.81,sintetico
+2024-05,1.88,sintetico
+2024-06,1.91 USD,sintetico
+Julio 2024,2.56 USD,sintetico
+ago-24,"3,18",sintetico
+Septiembre 2024,1.61 USD,sintetico
+Octubre 2024,3.05 USD,sintetico
+Noviembre 2024,$2.65,sintetico
+2024-12,2.80 USD,sintetico
+Enero 2025,2.55 USD,sintetico
+Febrero 2025,2.81,sintetico
+Marzo 2025,"3,20",sintetico
+2025-04,3.16,sintetico
+05/2025,2.26,sintetico
+2025-06,2.60,sintetico
+2025-07,3.20,real_EIA_FRED
+ago-25,2.91 USD,real_EIA_FRED
+Septiembre 2025,$2.97,real_EIA_FRED
+oct-25,$3.19,real_EIA_FRED
+11/2025,3.79,real_EIA_FRED
+Diciembre 2025,4.26,real_EIA_FRED
+2026-01,$7.72,real_EIA_FRED
+2026-02,3.62 USD,real_EIA_FRED
+Marzo 2026,$3.04,real_EIA_FRED
+2026-04,2.77,real_EIA_FRED
+may-26,$2.94,real_EIA_FRED
+2026-06,"3,15",real_EIA_FRED
+Julio 2026,2.90 USD,sintetico
+Agosto 2026,2.51,sintetico
+sep-26,2.28 USD,sintetico
+10/2026,2.19,sintetico
+nov-26,"2,75",sintetico
